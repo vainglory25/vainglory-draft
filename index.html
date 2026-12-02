@@ -828,7 +828,7 @@ HEROES.forEach(function(h){COST3[h]=2;COST5[h]=2});
 function costBase(sz){return Object.assign({},sz===5?COST5:COST3)}
 /* 併用不可・限定の初期値: 3v3用と5v5用を、別々に書いています(作成画面でホストが変更できます) */
 var EXCL3=[["チャーンウォーカー","ヴィオラ"],["ブラックフェザー","剣聖"],["ローレライ","サンポウ"]];      /* 併用不可: この2体は、同じチームで一緒に選べない */
-var LIM3=[["ヴィオラ",["ヴァーリア","ソー"]]];      /* 限定: 左のヒーローを選ぶと、残りの枠は右のヒーローからしか選べない */
+var LIM3=[["ヴィオラ",["ヴァーリア","ソー"]], ["チャ一ンウォーカー",["ヴァーリア","ソー"]]];      /* 限定: 左のヒーローを選ぶと、残りの枠は右のヒーローからしか選べない */
 var EXCL5=[["チャーンウォーカー","ヴィオラ"],["ブラックフェザー","剣聖"],["ローレライ","サンポウ"]];
 var LIM5=[];
 function exBase(sz){return {excl:JSON.parse(JSON.stringify(sz===5?EXCL5:EXCL3)),lim:JSON.parse(JSON.stringify(sz===5?LIM5:LIM3))}}
